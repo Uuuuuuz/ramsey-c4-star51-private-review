@@ -1,0 +1,26 @@
+Lean 4.33.0 / Mathlib v4.33.0
+Command: lake --wfail build
+
+ℹ [1/81] Replayed Ramsey59.NormCertificates
+info: Ramsey59/NormCertificates.lean:44:0: 'Ramsey59.product_table_correct' does not depend on any axioms
+info: Ramsey59/NormCertificates.lean:45:0: 'Ramsey59.normValue_not_square' depends on axioms: [propext, Quot.sound]
+ℹ [2/81] Replayed Ramsey59.LowerWitness
+info: Ramsey59/LowerWitness.lean:61:0: 'Ramsey59.lower_witness' depends on axioms: [propext]
+info: Ramsey59/LowerWitness.lean:62:0: 'Ramsey59.lower_no_four_cycle' depends on axioms: [propext, Quot.sound]
+info: Ramsey59/LowerWitness.lean:63:0: 'Ramsey59.lower_complement_max_degree' depends on axioms: [propext]
+ℹ [1382/1445] Replayed Ramsey59.UpperCounting
+info: Ramsey59/UpperCounting.lean:122:0: 'Ramsey59.force_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ramsey59/UpperCounting.lean:123:0: 'Ramsey59.square_add_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ramsey59/UpperCounting.lean:124:0: 'Ramsey59.missing_row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1991/1997] Replayed Ramsey59.NormObstruction
+info: Ramsey59/NormObstruction.lean:31:0: 'Ramsey59.irreducible_comp_sq_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1992/1997] Replayed Ramsey59.CertificateBridge
+info: Ramsey59/CertificateBridge.lean:24:0: 'Ramsey59.irreducible_of_signed_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1993/1997] Replayed Ramsey59.TraceObstruction
+info: Ramsey59/TraceObstruction.lean:44:0: 'Ramsey59.trace_obstruction_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1994/1997] Replayed Ramsey59.Assembly
+info: Ramsey59/Assembly.lean:22:0: 'Ramsey59.no_59_graph_of_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1995/1997] Built Ramsey59.CharpolySquare (9.7s)
+info: Ramsey59/CharpolySquare.lean:37:0: 'Ramsey59.charpoly_square_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1996/1997] Built Ramsey59 (2.9s)
+Build completed successfully (1997 jobs).
